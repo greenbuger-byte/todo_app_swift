@@ -6,8 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D162CCE62F3FAF300085D9A8 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D162CCE52F3FAF300085D9A8 /* FirebaseAuth */; };
+		D162CCE82F3FAF300085D9A8 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D162CCE72F3FAF300085D9A8 /* FirebaseCore */; };
+		D162CCEA2F3FAF300085D9A8 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D162CCE92F3FAF300085D9A8 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		D1746A882F3F05BF0050FE63 /* todo_list.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = todo_list.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1746A882F3F05BF0050FE63 /* TODO ARTY.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TODO ARTY.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +29,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D162CCE82F3FAF300085D9A8 /* FirebaseCore in Frameworks */,
+				D162CCE62F3FAF300085D9A8 /* FirebaseAuth in Frameworks */,
+				D162CCEA2F3FAF300085D9A8 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +42,7 @@
 			isa = PBXGroup;
 			children = (
 				D1746A8A2F3F05BF0050FE63 /* todo_list */,
+				D1746A992F3F13EE0050FE63 /* Frameworks */,
 				D1746A892F3F05BF0050FE63 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,17 +50,24 @@
 		D1746A892F3F05BF0050FE63 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D1746A882F3F05BF0050FE63 /* todo_list.app */,
+				D1746A882F3F05BF0050FE63 /* TODO ARTY.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D1746A992F3F13EE0050FE63 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		D1746A872F3F05BF0050FE63 /* todo_list */ = {
+		D1746A872F3F05BF0050FE63 /* TODO ARTY */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D1746A932F3F05C00050FE63 /* Build configuration list for PBXNativeTarget "todo_list" */;
+			buildConfigurationList = D1746A932F3F05C00050FE63 /* Build configuration list for PBXNativeTarget "TODO ARTY" */;
 			buildPhases = (
 				D1746A842F3F05BF0050FE63 /* Sources */,
 				D1746A852F3F05BF0050FE63 /* Frameworks */,
@@ -63,11 +80,14 @@
 			fileSystemSynchronizedGroups = (
 				D1746A8A2F3F05BF0050FE63 /* todo_list */,
 			);
-			name = todo_list;
+			name = "TODO ARTY";
 			packageProductDependencies = (
+				D162CCE52F3FAF300085D9A8 /* FirebaseAuth */,
+				D162CCE72F3FAF300085D9A8 /* FirebaseCore */,
+				D162CCE92F3FAF300085D9A8 /* FirebaseFirestore */,
 			);
 			productName = todo_list;
-			productReference = D1746A882F3F05BF0050FE63 /* todo_list.app */;
+			productReference = D1746A882F3F05BF0050FE63 /* TODO ARTY.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +105,7 @@
 					};
 				};
 			};
-			buildConfigurationList = D1746A832F3F05BF0050FE63 /* Build configuration list for PBXProject "todo_list" */;
+			buildConfigurationList = D1746A832F3F05BF0050FE63 /* Build configuration list for PBXProject "TODO ARTY" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +114,15 @@
 			);
 			mainGroup = D1746A7F2F3F05BF0050FE63;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D162CCE42F3FAF300085D9A8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D1746A892F3F05BF0050FE63 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				D1746A872F3F05BF0050FE63 /* todo_list */,
+				D1746A872F3F05BF0050FE63 /* TODO ARTY */,
 			);
 		};
 /* End PBXProject section */
@@ -259,8 +282,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -291,8 +313,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -313,7 +334,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D1746A832F3F05BF0050FE63 /* Build configuration list for PBXProject "todo_list" */ = {
+		D1746A832F3F05BF0050FE63 /* Build configuration list for PBXProject "TODO ARTY" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D1746A912F3F05C00050FE63 /* Debug */,
@@ -322,7 +343,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		D1746A932F3F05C00050FE63 /* Build configuration list for PBXNativeTarget "todo_list" */ = {
+		D1746A932F3F05C00050FE63 /* Build configuration list for PBXNativeTarget "TODO ARTY" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D1746A942F3F05C00050FE63 /* Debug */,
@@ -332,6 +353,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D162CCE42F3FAF300085D9A8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D162CCE52F3FAF300085D9A8 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D162CCE42F3FAF300085D9A8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D162CCE72F3FAF300085D9A8 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D162CCE42F3FAF300085D9A8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D162CCE92F3FAF300085D9A8 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D162CCE42F3FAF300085D9A8 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = D1746A802F3F05BF0050FE63 /* Project object */;
 }

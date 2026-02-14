@@ -1,17 +1,14 @@
-//
-//  todo_listApp.swift
-//  todo_list
-//
-//  Created by Greenbug on 13.02.2026.
-//
-
 import SwiftUI
+import FirebaseCore
 
 @main
 struct todo_listApp: App {
+    init(){
+        FirebaseApp.configure()
+    }
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
     }
 }
